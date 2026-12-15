@@ -16,7 +16,7 @@
 
 ## 👋 Sobre
 
-Desenvolvo aplicações de ponta a ponta. No **back-end**, serviços Java e Spring Boot, comunicação assíncrona com Apache Kafka e ambientes provisionados com Terraform. No **front-end**, interfaces web com Angular. Também uso Python para APIs e automação e venho construindo com LLMs e agentes de código, levando IA para dentro de sistemas e fluxos reais. Gosto de documentar bem o que construo.
+Desenvolvo aplicações de ponta a ponta. No **back-end**, serviços Java e Spring Boot, comunicação assíncrona com Apache Kafka e ambientes provisionados com Terraform. No **front-end**, interfaces web com React e Angular. Também uso Python para APIs e automação e venho construindo com LLMs e agentes de código, levando IA para dentro de sistemas e fluxos reais. Gosto de documentar bem o que construo.
 
 ## 🧰 Stack
 
@@ -30,7 +30,7 @@ Desenvolvo aplicações de ponta a ponta. No **back-end**, serviços Java e Spri
   <tr>
     <td><b>Front-end</b></td>
     <td>
-      <picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=angular,typescript,html,css&theme=light"><img alt="Angular, TypeScript, HTML, CSS" src="https://skillicons.dev/icons?i=angular,typescript,html,css&theme=dark"></picture>
+      <picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react,angular,typescript,html,css&theme=light"><img alt="React, Angular, TypeScript, HTML, CSS" src="https://skillicons.dev/icons?i=react,angular,typescript,html,css&theme=dark"></picture>
     </td>
   </tr>
   <tr>

@@ -28,6 +28,6 @@
     <rect class="bar" x="70" y="58" width="64" height="5" rx="2.5" fill="url(#ac)"/>
     <text class="t name" x="70" y="132">Rodolfo Lubeck</text>
     <text class="t role" x="72" y="172">Full Stack Engineer<tspan class="cur" fill="#a371f7"> _</tspan></text>
-    <text class="t sub" x="72" y="208">Java · Spring Boot · Kafka · Angular · Python · LLMs &amp; Agents</text>
+    <text class="t sub" x="72" y="208">Java · Spring Boot · Kafka · React · Angular · Python · LLMs &amp; Agents</text>
   </g>
 </svg>
