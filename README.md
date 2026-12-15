@@ -3,7 +3,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-  <img alt="Rodolfo Lubeck · Full Stack Developer" src="assets/banner-dark.svg" width="100%">
+  <img alt="Rodolfo Lubeck · Full Stack Engineer" src="assets/banner-dark.svg" width="100%">
 </picture>
 
 <br>
@@ -16,7 +16,7 @@
 
 ## 👋 Sobre
 
-Desenvolvo aplicações de ponta a ponta. No **back-end**, serviços Java e Spring Boot, comunicação assíncrona com Apache Kafka e ambientes provisionados com Terraform. No **front-end**, interfaces web com Angular. Também uso Python para APIs e automação, e gosto de documentar bem o que construo.
+Desenvolvo aplicações de ponta a ponta. No **back-end**, serviços Java e Spring Boot, comunicação assíncrona com Apache Kafka e ambientes provisionados com Terraform. No **front-end**, interfaces web com Angular. Também uso Python para APIs e automação e venho construindo com LLMs e agentes de código, levando IA para dentro de sistemas e fluxos reais. Gosto de documentar bem o que construo.
 
 ## 🧰 Stack
 
@@ -54,4 +54,4 @@ Desenvolvo aplicações de ponta a ponta. No **back-end**, serviços Java e Spri
 
 ## 🌱 Em estudo
 
-Arquitetura orientada a eventos · infraestrutura como código · desenvolvimento assistido por agentes de código
+Aplicações com LLMs e agentes · arquitetura orientada a eventos · infraestrutura como código
