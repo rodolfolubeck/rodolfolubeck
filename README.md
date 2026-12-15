@@ -37,7 +37,7 @@ Engenheiro de software sênior e tech lead, com 10 anos de experiência construi
     <td><b>Cloud &amp; infra</b></td>
     <td>
       <picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=aws,docker,terraform,grafana,git,github&theme=light"><img alt="AWS, Docker, Terraform, Grafana, Git, GitHub" src="https://skillicons.dev/icons?i=aws,docker,terraform,grafana,git,github&theme=dark"></picture>
-      <picture><source media="(prefers-color-scheme: light)" srcset="assets/datadog-light.svg"><img alt="Datadog" src="assets/datadog-dark.svg" width="48" height="48"></picture>
+      <picture><source media="(prefers-color-scheme: light)" srcset="assets/datadog-light-v2.svg"><img alt="Datadog" src="assets/datadog-dark-v2.svg" width="48" height="48"></picture>
     </td>
   </tr>
   <tr>
