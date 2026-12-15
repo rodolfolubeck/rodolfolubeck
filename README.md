@@ -1,36 +1,57 @@
-<h1 align="center">Rodolfo Lubeck</h1>
+<div align="center">
 
-<p align="center">
-  Desenvolvedor Full Stack · São Paulo, Brasil<br>
-  Aplicações web, APIs, mensageria e infraestrutura como código
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
+  <img alt="Rodolfo Lubeck · Full Stack Developer" src="assets/banner-dark.svg" width="100%">
+</picture>
 
-<p align="center">
-  <a href="https://rodolfolubeck.github.io/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-0b0b0f?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfólio"></a>
-  <a href="https://www.linkedin.com/in/rodolfo-lubeck/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-</p>
+<br>
 
-## Sobre
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-rodolfolubeck.github.io-58a6ff?style=flat-square&logo=githubpages&logoColor=white)](https://rodolfolubeck.github.io/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-rodolfo--lubeck-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rodolfo-lubeck/)
+![Local](https://img.shields.io/badge/S%C3%A3o%20Paulo-Brasil-2ea043?style=flat-square&logo=googlemaps&logoColor=white)
 
-Desenvolvo aplicações de ponta a ponta. No back-end, serviços Java e Spring Boot, comunicação assíncrona com Apache Kafka e ambientes provisionados com Terraform; no front-end, interfaces web com Angular. Também uso Python para APIs e automação, e gosto de documentar bem o que construo.
+</div>
 
-## Stack
+## 👋 Sobre
 
-<p>
-  <img src="https://skillicons.dev/icons?i=java,spring,kafka,python,flask,angular,typescript,html,css,docker,maven,terraform,git,github&perline=7" alt="Tecnologias">
-</p>
+Desenvolvo aplicações de ponta a ponta. No **back-end**, serviços Java e Spring Boot, comunicação assíncrona com Apache Kafka e ambientes provisionados com Terraform. No **front-end**, interfaces web com Angular. Também uso Python para APIs e automação, e gosto de documentar bem o que construo.
 
-## Projetos em destaque
+## 🧰 Stack
 
-| Projeto | O que é | Stack |
-|---|---|---|
-| [kafka-concepts-demo](https://github.com/rodolfolubeck/kafka-concepts-demo) | Produtor e consumidor Kafka expostos por API REST, com Docker Compose | Java 17, Spring Boot, Kafka |
-| [crud-angular-material](https://github.com/rodolfolubeck/crud-angular-material) | CRUD em Angular com Angular Material | Angular |
-| [capitalGains](https://github.com/rodolfolubeck/capitalGains) | Cálculo de imposto sobre ganhos de capital em operações com ações, a partir de entradas JSON | Java 23, Maven |
-| [generic-workspace](https://github.com/rodolfolubeck/generic-workspace) | Kit de workspace multi-repositório para humanos e agentes de código | Python |
-| [api-envio-de-emails](https://github.com/rodolfolubeck/api-envio-de-emails) | API REST para disparo de e-mails | Python, Flask |
-| [terraform-remote-state](https://github.com/rodolfolubeck/terraform-remote-state) | Terraform com state remoto | HCL |
+<table>
+  <tr>
+    <td><b>Back-end</b></td>
+    <td>
+      <picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=java,spring,kafka,python,flask,maven&theme=light"><img alt="Java, Spring, Kafka, Python, Flask, Maven" src="https://skillicons.dev/icons?i=java,spring,kafka,python,flask,maven&theme=dark"></picture>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Front-end</b></td>
+    <td>
+      <picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=angular,typescript,html,css&theme=light"><img alt="Angular, TypeScript, HTML, CSS" src="https://skillicons.dev/icons?i=angular,typescript,html,css&theme=dark"></picture>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Infra &amp; ferramentas</b></td>
+    <td>
+      <picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=docker,terraform,git,github&theme=light"><img alt="Docker, Terraform, Git, GitHub" src="https://skillicons.dev/icons?i=docker,terraform,git,github&theme=dark"></picture>
+    </td>
+  </tr>
+</table>
 
-## Em estudo
+## 🚀 Projetos em destaque
 
-Arquitetura orientada a eventos, infraestrutura como código e desenvolvimento assistido por agentes de código.
+| Projeto | Descrição | Stack |
+|:--|:--|:--|
+| [**kafka-concepts-demo**](https://github.com/rodolfolubeck/kafka-concepts-demo) | Produtor e consumidor Kafka expostos por API REST, com Docker Compose | `Java 17` `Spring Boot` `Kafka` |
+| [**crud-angular-material**](https://github.com/rodolfolubeck/crud-angular-material) | CRUD em Angular com Angular Material | `Angular` |
+| [**capitalGains**](https://github.com/rodolfolubeck/capitalGains) | Cálculo de imposto sobre ganhos de capital em operações com ações, a partir de entradas JSON | `Java 23` `Maven` |
+| [**generic-workspace**](https://github.com/rodolfolubeck/generic-workspace) | Kit de workspace multi-repositório para humanos e agentes de código | `Python` |
+| [**api-envio-de-emails**](https://github.com/rodolfolubeck/api-envio-de-emails) | API REST para disparo de e-mails | `Python` `Flask` |
+| [**terraform-remote-state**](https://github.com/rodolfolubeck/terraform-remote-state) | Terraform com state remoto | `HCL` |
+
+## 🌱 Em estudo
+
+Arquitetura orientada a eventos · infraestrutura como código · desenvolvimento assistido por agentes de código
